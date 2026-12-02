@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Third Lab Test (FlexBox) </title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: arial;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            text-align:center;
+            border: 2px solid black;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .header {
+            display: flex;
+            padding: 30px;
+            text-align: center;
+            height: 150px;
+        }
+
+        .middle {
+            display: flex;
+            gap: 10px;
+            height: 300px;
+        }
+
+        .sidebar {
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .content {
+            width: 75%;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .content_1 {
+            display: flex;
+            flex: 1;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .content_2 {
+            display: flex;
+            flex: 1;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .box {
+            border: 2px solid black;
+            background-color: orange;
+        }
+
+        .blue {
+            border: 2px solid skyblue;
+            background-color: skyblue;
+        }
+
+        .orange {
+            border: 2px solid orange;
+            background-color: orange;
+        }
+
+        .green {
+            border: 2px solid rgb(75, 221, 138);
+            background-color: rgb(75, 221, 138);
+        }
+
+        .yellow {
+            border: 2px solid yellow;
+            background-color: yellow;
+        }
+
+        .purple {
+            border: 2px solid purple;
+            background-color: purple;
+        }
+
+        .box {
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        .footer {
+            display: flex;
+            padding: 30px;
+            text-align: center;
+            height: 150px;
+        }
+        
+
+    </style>
+
+</head>
+<body>
+    
+    <div class="container"> 
+        <div class="box blue header"> Header </div>
+
+        <div class="middle">
+        <div class="box orange sidebar"> Sidebar </div>
+
+        <div class="content">
+        <div class="box green content_1"> Content 1 </div>
+        <div class="box yellow content_2"> Content 2 </div>
+        </div>
+
+        </div>
+
+        <div class="box purple footer"> Footer </div>
+    </div>
+</body>
+</html>
